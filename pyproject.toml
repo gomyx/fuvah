@@ -1,0 +1,4 @@
+[project]
+name = "fuvah"
+version = "0.1.0"
+description = "fuvah - hue shift for color values, in Python"
