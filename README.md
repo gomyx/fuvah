@@ -1,6 +1,6 @@
 # fuvah
 
-fuvah is a Python utility that inspects color values for hue shift issues and returns a precise exit code.
+With a default limit of 3024 findings, fuvah is a Python utility that inspects color values for hue shift issues and returns a precise exit code.
 
 fuvah - hue shift for color values, in Python
 
